@@ -3,7 +3,7 @@
 Writes the one-line cat review to /output/entry.txt.
 """
 
-ENTRY = "One star: he calls my 3 a.m. zoomies 'a phase,' as if he is not the hallway."
+ENTRY = "One star: he hired a crew to deep clean my territory, erasing a full year of scent-mapping in one afternoon."
 
 
 def main() -> None:
